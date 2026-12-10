@@ -26,13 +26,23 @@ export default function TabNavigator() {
           fontWeight: 'bold',
         },
 
-        tabBarActiveTintColor: '#2563EB',
-        tabBarInactiveTintColor: '#9CA3AF',
+        // Colores de alto contraste para que ambas pestañas sean visibles.
+        tabBarActiveTintColor: '#FFFFFF',
+        tabBarInactiveTintColor: '#DBEAFE',
 
         tabBarStyle: {
-          height: 65,
-          paddingBottom: 8,
+          backgroundColor: '#1E40AF',
+          borderTopColor: '#1D4ED8',
+          borderTopWidth: 1,
+          height: 70,
+          paddingBottom: 9,
           paddingTop: 8,
+          elevation: 10,
+        },
+
+        tabBarLabelStyle: {
+          fontSize: 12,
+          fontWeight: '700',
         },
 
         tabBarIcon: ({ color, size }) => {
