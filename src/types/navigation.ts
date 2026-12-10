@@ -12,5 +12,6 @@ export type DrawerParamList = {
 
 export type RootStackParamList = {
   Main: undefined;
-  ChestDetail: undefined;
+  RoutineDetail: { id: string };
+  AddRoutine: { id?: string } | undefined;
 };
